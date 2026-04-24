@@ -182,13 +182,14 @@
     <Content Include="Views\Home\Contact.cshtml" />
     <Content Include="Views\Home\Index.cshtml" />
     <Content Include="Views\Employee\Index.cshtml" />
+    <Content Include="Views\Cache\Index.cshtml" />
+    <Content Include="Views\ActionResult\Index.cshtml" />
+    <Content Include="Views\Exception\DivideByZeroError.cshtml" />
+    <Content Include="Views\Shared\DividebyZeroError.cshtml" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="App_Data\" />
     <Folder Include="Models\" />
-    <Folder Include="Views\ActionResult\" />
-    <Folder Include="Views\Cache\" />
-    <Folder Include="Views\Exception\" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Content\bootstrap.rtl.min.css.map" />

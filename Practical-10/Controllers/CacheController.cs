@@ -12,7 +12,8 @@ namespace Practical_10.Controllers
         [OutputCache(Duration = 300, VaryByParam = "none")]
         public ActionResult Index()
         {
-            return Content(DateTime.Now.ToString());
+            ViewBag.CurrentlyCachedTime = DateTime.Now.ToString();
+            return View();
         }
     }
 }

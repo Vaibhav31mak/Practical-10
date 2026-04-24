@@ -2,6 +2,11 @@
 @{
     ViewBag.Title = "Index";
 }
-
-<h2>ViewBag.Name</h2>
-
+@if (ViewBag.Name != null)
+{
+    <p>The name passed from the URL is: <strong>@ViewBag.Name</strong></p>
+}
+else
+{
+    <p>Kindly Provide a name in the route.</p>
+}
