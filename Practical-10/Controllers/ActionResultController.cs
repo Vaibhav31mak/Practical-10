@@ -18,7 +18,7 @@ namespace Practical_10.Controllers
 
         public JavaScriptResult GetJavaScript() => JavaScript("alert('JavaScriptResult Executed!');");
 
-        public JsonResult GetJson() => Json(new { Status = "Success", Message = "JSON Data" });
+        public JsonResult GetJson() => Json(new { Status = "Success", Message = "JSON Data" }, JsonRequestBehavior.AllowGet);
 
         public FileContentResult GetFile()
         {

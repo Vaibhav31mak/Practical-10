@@ -1,0 +1,26 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Action Results</h2>
+<p>Note: The View Result link is not here because this current view on clicking the task 3 on navlink demonstrates it.</p>
+
+<div class="d-flex flex-column flex-md-row flex-wrap gap-2 justify-content-center">
+
+    @Html.ActionLink("Content Result", "GetContent", null,
+        new { @class = "btn btn-primary flex-fill flex-md-grow-0" })
+
+    @Html.ActionLink("Empty Result", "GetEmptyResult", null,
+        new { @class = "btn btn-secondary flex-fill flex-md-grow-0" })
+
+    @Html.ActionLink("JavaScript Result", "GetJavaScript", null,
+        new { @class = "btn btn-warning text-dark flex-fill flex-md-grow-0" })
+
+    @Html.ActionLink("JSON Result", "GetJson", null,
+        new { @class = "btn btn-success flex-fill flex-md-grow-0" })
+
+    @Html.ActionLink("File Result", "GetFile", null,
+        new { @class = "btn btn-info text-dark flex-fill flex-md-grow-0" })
+
+</div>
